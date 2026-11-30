@@ -212,4 +212,4 @@ a.photo-card:hover { color: #fff; }
 
 /* Logbook: the table area keeps a fixed height (set in app.js) */
 .table-card .table-responsive { transition: none; }
-.table-card .dt-empty { padding: 3rem 0; color: var(--muted); }
+.table-card table.dataTable > tbody > tr > td.dt-empty { vertical-align: middle; text-align: center; color: var(--muted); border-bottom: 0; }

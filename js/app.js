@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
         info: 'Showing _START_–_END_ of _TOTAL_ ascents',
         infoFiltered: '(filtered from _MAX_)',
         infoEmpty: 'No ascents to show',
-        zeroRecords: 'No ascents found'
+        zeroRecords: '<i class="bi bi-search d-block fs-2 mb-2"></i>No ascents found'
       }
     });
     // Let the table scroll horizontally on small screens
@@ -56,8 +56,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const rows = len === -1 ? dt.rows().count() : Math.min(len, dt.rows().count());
       wrap.style.minHeight = Math.ceil(headHeight + rowHeight * rows + 2) + 'px';
     };
+    // The "No ascents found" row fills the whole table area
+    const fillEmpty = () => {
+      const empty = table.querySelector('td.dt-empty');
+      if (empty) empty.style.height = (parseFloat(wrap.style.minHeight) - headHeight - 2) + 'px';
+    };
     fixHeight();
     dt.on('length', fixHeight);
+    dt.on('draw', fillEmpty);
   }
 
   // Join form: Bootstrap validation + confirmation modal
