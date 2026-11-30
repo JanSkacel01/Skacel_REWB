@@ -176,3 +176,28 @@ h1, h2, h3, h4, .display-6 { font-weight: 700; letter-spacing: -.01em; }
 
 /* "Guide" badge on crag cards that have their own page */
 .photo-card .guide-badge { left: auto; right: 1rem; }
+
+/* Home: stats band */
+.stats-band { background: var(--accent); color: #fff; padding: 2.5rem 0; }
+.stats-band .stat-value { font-size: 2.4rem; font-weight: 800; line-height: 1.1; }
+.stats-band .stat-label { font-size: .9rem; opacity: .85; }
+
+/* Home: grade pill in "Latest ascents" */
+.grade-pill {
+  width: 2.75rem; height: 2.75rem; flex-shrink: 0; border-radius: .7rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--accent-soft); color: var(--accent); font-weight: 800;
+}
+
+/* Home: photo call-to-action banner */
+.cta-banner {
+  position: relative; border-radius: 1.25rem; overflow: hidden;
+  background-size: cover; background-position: center; color: #fff;
+  padding: 4rem 2rem;
+}
+.cta-banner::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(17,24,39,.85) 0%, rgba(17,24,39,.55) 60%, rgba(17,24,39,.25) 100%); }
+.cta-banner .cta-content { position: relative; max-width: 34rem; }
+@media (min-width: 992px) { .cta-banner { padding: 5rem 4rem; } }
+
+a.photo-card { text-decoration: none; }
+a.photo-card:hover { color: #fff; }
