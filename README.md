@@ -2,11 +2,16 @@
 
 A personal responsive website about bouldering and wall climbing, built with **Bootstrap 5**.
 
+## Links
+
+- **Live website:** https://janskacel01.github.io/Skacel_REWB/
+- **Mobile wireframe (Figma):** [Chalk & Crimp – Mobile homepage wireframe](https://www.figma.com/design/bdyoqr50nqgM0NfeL17AkP/Chalk---Crimp-%E2%80%93-Mobile-homepage-wireframe?node-id=0-1&t=LbDHd2jDpPnaagBw-1)
+
 ## Pages
 
 | Page | Content |
 |---|---|
-| `index.html` | Home – carousel, introduction, tabs with climbing disciplines |
+| `index.html` | Home – carousel, intro, stats, featured crags, discipline tabs, progress, latest ascents, tips |
 | `about.html` | About me – my story, stats, gear |
 | `crags.html` | Crags – photo cards with a detail modal |
 | `petrohrad.html` | Crag guide – third breadcrumb level (Home / Crags / Petrohrad) |
