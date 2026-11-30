@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sign up for a climbing session.">
+  <title>Join a session | Chalk &amp; Crimp</title>
+  <link rel="icon" href="img/favicon.svg?v=5" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+<header class="sticky-top">
+  <nav class="navbar navbar-expand-lg site-nav py-3" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand logo d-flex align-items-center gap-2" href="index.html" aria-label="Chalk &amp; Crimp – home"><img src="img/logo-mark.svg?v=5" alt="" width="40" height="40" class="logo-img"><span class="logo-text"><span class="logo-name">Chalk<span class="logo-amp">&amp;</span>Crimp</span><span class="logo-tag">Bouldering journal</span></span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house me-1"></i>Home</a></li><li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-person me-1"></i>About me</a></li><li class="nav-item"><a class="nav-link" href="crags.html"><i class="bi bi-geo-alt me-1"></i>Crags</a></li><li class="nav-item"><a class="nav-link" href="logbook.html"><i class="bi bi-journal-text me-1"></i>Logbook</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-primary rounded-pill active" href="join.html" aria-current="page"><i class="bi bi-calendar-check me-1"></i>Join a session</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+
+<section class="page-title">
+  <div class="container">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb mb-4"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Join a session</li></ol></nav>
+    <h1 class="display-6 mb-2">Join a session</h1>
+    <p class="lead mb-0">Sign up for a gym evening or an outdoor trip. Beginners are welcome.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row gy-5 gx-lg-5">
+      <div class="col-lg-8">
+        <form id="joinForm" class="form-card" novalidate>
+          <h2 class="h4 mb-4">Registration</h2>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="firstName" class="form-label">First name</label>
+              <input type="text" class="form-control" id="firstName" required autocomplete="given-name">
+              <div class="invalid-feedback">Please enter your first name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="lastName" class="form-label">Last name</label>
+              <input type="text" class="form-control" id="lastName" required autocomplete="family-name">
+              <div class="invalid-feedback">Please enter your last name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">E-mail</label>
+              <div class="input-group has-validation">
+                <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                <input type="email" class="form-control" id="email" placeholder="name@example.com" required autocomplete="email">
+                <div class="invalid-feedback">Please enter a valid e-mail.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="phone" class="form-label">Phone <span class="text-body-secondary fw-normal">(optional)</span></label>
+              <div class="input-group has-validation">
+                <span class="input-group-text">+420</span>
+                <input type="tel" class="form-control" id="phone" placeholder="777 123 456" pattern="[0-9 ]{9,11}" autocomplete="tel-national">
+                <div class="invalid-feedback">Enter 9 digits, e.g. 777 123 456.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="session" class="form-label">Session</label>
+              <select class="form-select" id="session" required>
+                <option value="" selected disabled>Choose a session</option>
+                <option>Gym bouldering (Tue / Thu evening)</option>
+                <option>Top-rope evening</option>
+                <option>Intro to bouldering for beginners</option>
+                <option>Outdoor trip &ndash; Petrohrad</option>
+                <option>Outdoor trip &ndash; Tisá Walls</option>
+              </select>
+              <div class="invalid-feedback">Please choose a session.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="date" class="form-label">Preferred date</label>
+              <input type="date" class="form-control" id="date" required>
+              <div class="invalid-feedback">Please pick a date from today on.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="shoeSize" class="form-label">Shoe size for rental <span class="text-body-secondary fw-normal">(optional)</span></label>
+              <div class="input-group has-validation">
+                <input type="number" class="form-control" id="shoeSize" min="33" max="48" placeholder="42">
+                <span class="input-group-text">EU</span>
+                <div class="invalid-feedback">Size between 33 and 48.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="source" class="form-label">How did you find me?</label>
+              <select class="form-select" id="source">
+                <option>Instagram</option>
+                <option>A friend</option>
+                <option>In the gym</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <fieldset class="col-12">
+              <legend class="form-label fs-6">Experience</legend>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="level" id="level1" value="beginner" required>
+                <label class="form-check-label" for="level1">Beginner</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="level" id="level2" value="intermediate" required>
+                <label class="form-check-label" for="level2">Intermediate</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="level" id="level3" value="advanced" required>
+                <label class="form-check-label" for="level3">Advanced</label>
+              </div>
+              <div class="invalid-feedback group-feedback">Please choose your experience level.</div>
+            </fieldset>
+
+            <fieldset class="col-12">
+              <legend class="form-label fs-6">I am interested in</legend>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="intBoulder">
+                <label class="form-check-label" for="intBoulder">Bouldering</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="intTop">
+                <label class="form-check-label" for="intTop">Top-rope</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="intLead">
+                <label class="form-check-label" for="intLead">Lead climbing</label>
+              </div>
+            </fieldset>
+
+            <div class="col-12">
+              <label for="message" class="form-label">Message <span class="text-body-secondary fw-normal">(optional)</span></label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Anything I should know, e.g. injuries or what you want to learn."></textarea>
+            </div>
+
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="consent" required>
+                <label class="form-check-label" for="consent">I understand that climbing is a risky sport and I take part at my own responsibility.</label>
+                <div class="invalid-feedback">You must agree before signing up.</div>
+              </div>
+            </div>
+
+            <div class="col-12 d-flex justify-content-end gap-2 pt-2">
+              <button type="reset" class="btn btn-light rounded-pill">Clear</button>
+              <button type="submit" class="btn btn-primary rounded-pill px-4"><i class="bi bi-floppy me-2"></i>Save</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="feature-card h-auto mb-4">
+          <h2 class="h5 mb-3">Regular sessions</h2>
+          <ul class="list-unstyled d-grid gap-3 mb-0">
+            <li class="d-flex gap-3"><span class="icon-tile flex-shrink-0"><i class="bi bi-building"></i></span><div><strong>Gym bouldering</strong><div class="small text-body-secondary">Tuesday &amp; Thursday, 18:00</div></div></li>
+            <li class="d-flex gap-3"><span class="icon-tile flex-shrink-0"><i class="bi bi-people"></i></span><div><strong>Beginners intro</strong><div class="small text-body-secondary">First Saturday of the month</div></div></li>
+            <li class="d-flex gap-3"><span class="icon-tile flex-shrink-0"><i class="bi bi-tree"></i></span><div><strong>Outdoor trip</strong><div class="small text-body-secondary">Once a month, weather permitting</div></div></li>
+          </ul>
+        </div>
+        <img src="img/gym-wall.jpg" class="img-rounded" style="aspect-ratio:4/3" alt="Climber in a bouldering gym">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="modal fade" id="savedModal" tabindex="-1" aria-labelledby="savedModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 rounded-4 text-center p-3">
+      <div class="modal-body">
+        <span class="icon-tile mb-3" style="width:3.5rem;height:3.5rem;font-size:1.6rem"><i class="bi bi-check-lg"></i></span>
+        <h2 class="h4" id="savedModalTitle">Thanks, <span id="savedName"></span>!</h2>
+        <p class="text-body-secondary mb-4">Your registration has been saved. I will send you the details by e-mail.</p>
+        <button type="button" class="btn btn-primary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <a class="logo d-inline-flex align-items-center gap-2 mb-3" href="index.html" aria-label="Chalk &amp; Crimp – home"><img src="img/logo-mark.svg?v=5" alt="" width="40" height="40" class="logo-img"><span class="logo-text"><span class="logo-name">Chalk<span class="logo-amp">&amp;</span>Crimp</span><span class="logo-tag">Bouldering journal</span></span></a>
+        <p class="text-body-secondary mb-0">A personal website about bouldering and wall climbing.</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h2 class="mb-3">Pages</h2>
+        <ul class="list-unstyled d-grid gap-2 mb-0">
+          <li><a href="about.html">About me</a></li>
+          <li><a href="crags.html">Crags</a></li>
+          <li><a href="logbook.html">Logbook</a></li>
+          <li><a href="join.html">Join a session</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4">
+        <h2 class="mb-3">Follow</h2>
+        <ul class="list-unstyled d-grid gap-2 mb-0">
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener"><i class="bi bi-instagram me-2"></i>Instagram</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener"><i class="bi bi-youtube me-2"></i>YouTube</a></li>
+          <li><a href="join.html"><i class="bi bi-envelope me-2"></i>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="text-body-secondary small mt-5 mb-0">&copy; 2026 Chalk &amp; Crimp. Photos from Unsplash.</p>
+  </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js?v=5"></script>
+</body>
+</html>

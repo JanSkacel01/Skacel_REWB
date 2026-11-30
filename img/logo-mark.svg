@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Chalk &amp; Crimp logo">
+  <rect width="48" height="48" rx="12" fill="#14965f"/>
+  <!-- boulder -->
+  <path d="M7 39 L14.2 23.4 C15.6 20.4 19.4 19.9 21.4 22.5 L23.4 25 L29.2 13.4 C30.8 10.3 35.2 10.5 36.6 13.7 L41.4 26.4 C42.6 30 42.6 35 41.6 39 Z" fill="#fff"/>
+  <!-- shaded right face -->
+  <path d="M29.2 13.4 C30.8 10.3 35.2 10.5 36.6 13.7 L41.4 26.4 C42.6 30 42.6 35 41.6 39 L33.5 39 Z" fill="#cdeedd"/>
+  <!-- route of holds -->
+  <ellipse cx="15.8" cy="33.6" rx="2.4" ry="1.7" fill="#14965f" transform="rotate(-20 15.8 33.6)"/>
+  <ellipse cx="22.4" cy="29.6" rx="2" ry="1.5" fill="#14965f" transform="rotate(15 22.4 29.6)"/>
+  <ellipse cx="27.6" cy="22.6" rx="1.9" ry="1.4" fill="#14965f" transform="rotate(-25 27.6 22.6)"/>
+  <circle cx="32.2" cy="16.4" r="1.6" fill="#14965f"/>
+  <!-- ground -->
+  <rect x="5" y="39" width="38" height="2.4" rx="1.2" fill="#0f7a4d"/>
+</svg>

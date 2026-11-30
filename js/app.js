@@ -1,0 +1,70 @@
+/* Chalk & Crimp – small page scripts */
+document.addEventListener('DOMContentLoaded', () => {
+
+  // Crags: fill the detail modal from the clicked card's data-* attributes
+  const cragModal = document.getElementById('cragModal');
+  if (cragModal) {
+    cragModal.addEventListener('show.bs.modal', (event) => {
+      const d = event.relatedTarget.dataset;
+      cragModal.querySelector('.modal-title').textContent = d.name;
+      const img = cragModal.querySelector('img');
+      img.src = d.img;
+      img.alt = d.name;
+      for (const key of ['location', 'rock', 'style', 'season', 'desc', 'rules']) {
+        cragModal.querySelector(`[data-field="${key}"]`).textContent = d[key];
+      }
+    });
+  }
+
+  // Logbook: DataTable with paging, sorting and searching
+  if (document.getElementById('logbookTable')) {
+    new DataTable('#logbookTable', {
+      order: [[0, 'desc']],
+      pageLength: 10,
+      lengthMenu: [10, 25, 50, { label: 'All', value: -1 }],
+      columnDefs: [
+        { targets: 0, orderSequence: ['desc', 'asc'] },
+        { targets: '_all', className: 'dt-left', orderSequence: ['asc', 'desc'] }
+      ],
+      language: {
+        search: '',
+        searchPlaceholder: 'Search ascents…',
+        lengthMenu: '_MENU_ per page',
+        info: 'Showing _START_–_END_ of _TOTAL_ ascents',
+        infoFiltered: '(filtered from _MAX_)',
+        zeroRecords: 'No ascents found'
+      }
+    });
+    // Let the table scroll horizontally on small screens
+    const table = document.getElementById('logbookTable');
+    const wrap = document.createElement('div');
+    wrap.className = 'table-responsive';
+    table.before(wrap);
+    wrap.append(table);
+  }
+
+  // Join form: Bootstrap validation + confirmation modal
+  const form = document.getElementById('joinForm');
+  if (form) {
+    const now = new Date();
+    const pad = (n) => String(n).padStart(2, '0');
+    const today = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+    form.querySelector('#date').min = today;
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!form.checkValidity()) {
+        form.classList.add('was-validated');
+        form.querySelector(':invalid').focus();
+        return;
+      }
+      const name = form.querySelector('#firstName').value.trim();
+      document.getElementById('savedName').textContent = name;
+      bootstrap.Modal.getOrCreateInstance(document.getElementById('savedModal')).show();
+      form.reset();
+      form.classList.remove('was-validated');
+    });
+
+    form.addEventListener('reset', () => form.classList.remove('was-validated'));
+  }
+});
