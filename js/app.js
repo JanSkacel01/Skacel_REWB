@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Logbook: DataTable with paging, sorting and searching
   if (document.getElementById('logbookTable')) {
-    new DataTable('#logbookTable', {
+    const dt = new DataTable('#logbookTable', {
       order: [[0, 'desc']],
       pageLength: 10,
       lengthMenu: [10, 25, 50, { label: 'All', value: -1 }],
@@ -36,6 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
         lengthMenu: '_MENU_ per page',
         info: 'Showing _START_–_END_ of _TOTAL_ ascents',
         infoFiltered: '(filtered from _MAX_)',
+        infoEmpty: 'No ascents to show',
         zeroRecords: 'No ascents found'
       }
     });
@@ -45,6 +46,18 @@ document.addEventListener('DOMContentLoaded', () => {
     wrap.className = 'table-responsive';
     table.before(wrap);
     wrap.append(table);
+
+    // Keep the table area as tall as a full page of rows, so searching
+    // or filtering does not make the card (and the paging) jump around
+    const headHeight = table.tHead.getBoundingClientRect().height;
+    const rowHeight = table.tBodies[0].rows[0].getBoundingClientRect().height;
+    const fixHeight = () => {
+      const len = dt.page.len();
+      const rows = len === -1 ? dt.rows().count() : Math.min(len, dt.rows().count());
+      wrap.style.minHeight = Math.ceil(headHeight + rowHeight * rows + 2) + 'px';
+    };
+    fixHeight();
+    dt.on('length', fixHeight);
   }
 
   // Join form: Bootstrap validation + confirmation modal

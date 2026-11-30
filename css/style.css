@@ -144,10 +144,18 @@ h1, h2, h3, h4, .display-6 { font-weight: 700; letter-spacing: -.01em; }
 .form-label { font-weight: 500; }
 
 /* Footer */
-.site-footer { border-top: 1px solid var(--line); padding: 3.5rem 0 2rem; font-size: .925rem; }
-.site-footer h2 { font-size: 1rem; }
-.site-footer a { color: var(--muted); text-decoration: none; }
-.site-footer a:hover { color: var(--accent); }
+.site-footer {
+  background: #111827; color: #9ca3af;
+  padding: 4rem 0 2rem; font-size: .925rem;
+  --bs-secondary-color: #9ca3af;
+}
+.site-footer h2 { font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #fff; }
+.site-footer a { color: #d1d5db; text-decoration: none; transition: color .15s; }
+.site-footer a:hover { color: #4ade80; }
+.site-footer .logo, .site-footer .logo:hover { color: #fff; }
+.site-footer .logo-amp { color: #4ade80; }
+.site-footer .logo-tag { color: #9ca3af; }
+.site-footer .footer-bottom { border-top: 1px solid rgba(255,255,255,.1); margin-top: 3rem; padding-top: 1.5rem; }
 
 /* Show only errors after validation, no green "valid" styling */
 .was-validated .form-control:valid,
@@ -201,3 +209,7 @@ h1, h2, h3, h4, .display-6 { font-weight: 700; letter-spacing: -.01em; }
 
 a.photo-card { text-decoration: none; }
 a.photo-card:hover { color: #fff; }
+
+/* Logbook: the table area keeps a fixed height (set in app.js) */
+.table-card .table-responsive { transition: none; }
+.table-card .dt-empty { padding: 3rem 0; color: var(--muted); }
