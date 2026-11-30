@@ -13,6 +13,10 @@ document.addEventListener('DOMContentLoaded', () => {
       for (const key of ['location', 'rock', 'style', 'season', 'desc', 'rules']) {
         cragModal.querySelector(`[data-field="${key}"]`).textContent = d[key];
       }
+      // Link to the crag's own guide page (only some crags have one)
+      const guide = cragModal.querySelector('[data-field="guide"]');
+      guide.classList.toggle('d-none', !d.guide);
+      guide.href = d.guide || '#';
     });
   }
 

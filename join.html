@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Sign up for a climbing session.">
   <title>Join a session | Chalk &amp; Crimp</title>
-  <link rel="icon" href="img/favicon.svg?v=5" type="image/svg+xml">
+  <link rel="icon" href="img/favicon.svg?v=6" type="image/svg+xml">
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body>
 <header class="sticky-top">
   <nav class="navbar navbar-expand-lg site-nav py-3" aria-label="Main navigation">
     <div class="container">
-      <a class="navbar-brand logo d-flex align-items-center gap-2" href="index.html" aria-label="Chalk &amp; Crimp – home"><img src="img/logo-mark.svg?v=5" alt="" width="40" height="40" class="logo-img"><span class="logo-text"><span class="logo-name">Chalk<span class="logo-amp">&amp;</span>Crimp</span><span class="logo-tag">Bouldering journal</span></span></a>
+      <a class="navbar-brand logo d-flex align-items-center gap-2" href="index.html" aria-label="Chalk &amp; Crimp – home"><img src="img/logo-mark.svg?v=6" alt="" width="40" height="40" class="logo-img"><span class="logo-text"><span class="logo-name">Chalk<span class="logo-amp">&amp;</span>Crimp</span><span class="logo-tag">Bouldering journal</span></span></a>
       <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -42,7 +42,8 @@
     <div class="row gy-5 gx-lg-5">
       <div class="col-lg-8">
         <form id="joinForm" class="form-card" novalidate>
-          <h2 class="h4 mb-4">Registration</h2>
+          <h2 class="h4 mb-1">Registration</h2>
+          <p class="small text-body-secondary mb-4">All fields are required unless marked as optional.</p>
           <div class="row g-3">
             <div class="col-md-6">
               <label for="firstName" class="form-label">First name</label>
@@ -96,8 +97,9 @@
               </div>
             </div>
             <div class="col-md-6">
-              <label for="source" class="form-label">How did you find me?</label>
+              <label for="source" class="form-label">How did you find me? <span class="text-body-secondary fw-normal">(optional)</span></label>
               <select class="form-select" id="source">
+                <option value="" selected>Choose&hellip;</option>
                 <option>Instagram</option>
                 <option>A friend</option>
                 <option>In the gym</option>
@@ -123,7 +125,7 @@
             </fieldset>
 
             <fieldset class="col-12">
-              <legend class="form-label fs-6">I am interested in</legend>
+              <legend class="form-label fs-6">I am interested in <span class="text-body-secondary fw-normal">(optional)</span></legend>
               <div class="form-check form-check-inline">
                 <input class="form-check-input" type="checkbox" id="intBoulder">
                 <label class="form-check-label" for="intBoulder">Bouldering</label>
@@ -192,7 +194,7 @@
   <div class="container">
     <div class="row g-4">
       <div class="col-md-5">
-        <a class="logo d-inline-flex align-items-center gap-2 mb-3" href="index.html" aria-label="Chalk &amp; Crimp – home"><img src="img/logo-mark.svg?v=5" alt="" width="40" height="40" class="logo-img"><span class="logo-text"><span class="logo-name">Chalk<span class="logo-amp">&amp;</span>Crimp</span><span class="logo-tag">Bouldering journal</span></span></a>
+        <a class="logo d-inline-flex align-items-center gap-2 mb-3" href="index.html" aria-label="Chalk &amp; Crimp – home"><img src="img/logo-mark.svg?v=6" alt="" width="40" height="40" class="logo-img"><span class="logo-text"><span class="logo-name">Chalk<span class="logo-amp">&amp;</span>Crimp</span><span class="logo-tag">Bouldering journal</span></span></a>
         <p class="text-body-secondary mb-0">A personal website about bouldering and wall climbing.</p>
       </div>
       <div class="col-6 col-md-3">
@@ -218,6 +220,6 @@
 </footer>
 
 <script src="js/bootstrap.bundle.min.js"></script>
-<script src="js/app.js?v=5"></script>
+<script src="js/app.js?v=6"></script>
 </body>
 </html>

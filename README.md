@@ -9,6 +9,7 @@ A personal responsive website about bouldering and wall climbing, built with **B
 | `index.html` | Home – carousel, introduction, tabs with climbing disciplines |
 | `about.html` | About me – my story, stats, gear |
 | `crags.html` | Crags – photo cards with a detail modal |
+| `petrohrad.html` | Crag guide – third breadcrumb level (Home / Crags / Petrohrad) |
 | `logbook.html` | Logbook – DataTable with 56 ascents (paging, sorting, search) |
 | `join.html` | Join a session – registration form with validation |
 

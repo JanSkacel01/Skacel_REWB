@@ -173,3 +173,6 @@ h1, h2, h3, h4, .display-6 { font-weight: 700; letter-spacing: -.01em; }
 
 /* Error message for the radio group */
 .was-validated fieldset:has(:invalid) > .group-feedback { display: block; }
+
+/* "Guide" badge on crag cards that have their own page */
+.photo-card .guide-badge { left: auto; right: 1rem; }
